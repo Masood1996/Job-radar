@@ -99,6 +99,50 @@
     "description": "More"
   },
   {
+    "id": "6b3d0feda0b47fc6",
+    "status": "new",
+    "foundAt": "2026-12-18T22:00:03.097376+00:00",
+    "company": "Polpharma",
+    "country": "Poland",
+    "title": "Careers",
+    "url": "https://polpharma.pl/en/kariera/praca-w-polpharmie",
+    "score": 51,
+    "description": "Careers"
+  },
+  {
+    "id": "2eee8d09c56dc04d",
+    "status": "new",
+    "foundAt": "2026-12-18T22:00:03.108861+00:00",
+    "company": "Polpharma",
+    "country": "Poland",
+    "title": "Check job offers",
+    "url": "https://polpharma.wd3.myworkdayjobs.com/en-US/Polpharma?source=polpharma.zew",
+    "score": 51,
+    "description": "Check job offers"
+  },
+  {
+    "id": "0e3f88f7b505cc1c",
+    "status": "new",
+    "foundAt": "2026-12-18T22:00:03.099168+00:00",
+    "company": "Polpharma",
+    "country": "Poland",
+    "title": "Quality control and assurance",
+    "url": "https://polpharma.pl/en/kariera/praca-w-polpharmie#kontrola",
+    "score": 51,
+    "description": "Quality control and assurance"
+  },
+  {
+    "id": "8fd76afc0de0a889",
+    "status": "new",
+    "foundAt": "2026-12-18T22:00:03.109733+00:00",
+    "company": "Polpharma",
+    "country": "Poland",
+    "title": "See job offers – Workday",
+    "url": "https://polpharma.com/",
+    "score": 51,
+    "description": "See job offers – Workday"
+  },
+  {
     "id": "71d6ec00effe463f",
     "status": "new",
     "foundAt": "2026-10-01T22:42:24.293978+00:00",
